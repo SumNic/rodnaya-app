@@ -49,3 +49,5 @@ cd client
 export CAPACITOR_ANDROID_STUDIO_PATH="/snap/android-studio/209/bin/studio.sh"
 yarn build && yarn cap sync && yarn cap open android
 ```
+
+test
