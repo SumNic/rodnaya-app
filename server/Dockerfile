@@ -11,7 +11,7 @@ COPY . .
 
 RUN yarn build
 
-FROM node:alpine as prod
+FROM node:24-alpine as prod
 
 WORKDIR /app
 
