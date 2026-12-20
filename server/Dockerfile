@@ -1,5 +1,5 @@
 # FROM node:alpine As dev
-FROM node:22-alpine as dev
+FROM node:24-alpine as dev
 
 WORKDIR /app
 
