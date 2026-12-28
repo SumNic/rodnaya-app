@@ -56,8 +56,13 @@ services:
   migrate:
     image: sumnic82/rodnaya-server:${IMAGE_TAG}
     command: yarn migrate:prod
+    env_file:
+      - ./server/.env.prod
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
+    networks:
+      - app_net
 
 
 networks:
